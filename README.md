@@ -15,15 +15,11 @@
 
 </div>
 
----
-
 ## 📌 Sobre o Projeto
 
 Este repositório contém a implementação prática de **Padrões de Projeto (Design Patterns)** consagrados pela **GoF (Gang of Four)**, abstraídos e otimizados com o ecossistema do **Spring Framework / Spring Boot**[cite: 6, 9].
 
 O objetivo deste laboratório é demonstrar como substituir acoplamentos rígidos e estruturas verbosas por soluções elegantes, modularizadas e mantidas via Injeção de Dependência e Inversão de Controle (IoC/DI)[cite: 9].
-
----
 
 ## 🏛️ Padrões de Projeto Implementados
 
@@ -33,8 +29,6 @@ O objetivo deste laboratório é demonstrar como substituir acoplamentos rígido
 | 🎯 **Strategy** | Comportamental | Simplifica variações de algoritmos e regras de negócio definindo interfaces coesas (`Repository`, `Service` interfaces)[cite: 6, 9]. |
 | 🏛️ **Facade** | Estrutural | Prove uma interface unificada para um conjunto de interfaces num subsistema, encapsulando chamadas externas complexas (ex: integração com OpenFeign / ViaCEP)[cite: 6, 9]. |
 
----
-
 ## 🛠️ Tecno-Stack e Ferramentas
 
 - **Linguagem:** Java 17+ / OpenJDK[cite: 6, 7]
@@ -43,15 +37,11 @@ O objetivo deste laboratório é demonstrar como substituir acoplamentos rígido
 - **Banco de Dados (In-Memory):** H2 Database
 - **Estilo Arquitetural:** REST API / MVC Layered Architecture
 
----
-
 ## 🔒 Selos de Qualidade e Segurança
 
 - **Injeção de Dependência Segura:** Utilização preferencial de construtores imutáveis em vez de `@Autowired` em campos.
 - **Análise Estática:** Projeto compatível com validações CodeQL e SonarCloud[cite: 9].
 - **Gerenciamento de Segredos:** Sem credenciais hardcoded nos arquivos de configuração (`application.properties`).
-
----
 
 ## 🌿 Estrutura de Branches e Workflow (Git)
 
@@ -62,31 +52,29 @@ O projeto segue uma convenção de GitFlow simplificado e seguro para evolução
 - **`feature/nome-da-feature`:** Branches secundárias para implementação isolada de novos padrões e endpoints.
 - **`fix/descricao-do-bug`:** Branches de correção pontual.
 
----
-
 ## 🚀 Como Executar o Projeto Localmente
 
 1. **Clonar o repositório:**
    ```bash
    git clone [https://github.com/Rafael-TOZATO/lab-padroes-projeto-spring.git](https://github.com/Rafael-TOZATO/lab-padroes-projeto-spring.git)
 
----
+**Rafael Ornelas Tozato**
 
-## 💻 PROJETOS E PORTFÓLIOS
-- **App Ecosystem:** [tozato-ai-core.vercel.app](https://tozato-ai-core.vercel.app)
-- **H-Folio:** [h-folio-l0.vercel.app](https://h-folio-l0.vercel.app)
+Engenharia Química | Garantia da Qualidade | Governança 4.0
 
-## 🐙 CÓDIGO E REPOSITÓRIOS
-- **GitHub:** [github.com/Rafael-TOZATO](https://github.com/Rafael-TOZATO)
+## 📬 CONTATOS E PERFIS
 
-## ✍️ ARTIGOS E PUBLICAÇÕES
-- **Medium:** [medium.com/@ornelas.tozato](https://medium.com/@ornelas.tozato)
+💻 **PROJETOS E PORTFÓLIOS**
+* Ecossistema de Aplicativos: [tozato-ai-core.vercel.app](https://tozato-ai-core.vercel.app)
+* H-Folio Professional: [h-folio-I0.vercel.app](https://h-folio-I0.vercel.app)
 
-## 📬 CONTATOS
-- **E-mail:** ornelas.tozato@gmail.com
-- **LinkedIn:** [rafaeltozato81](https://www.linkedin.com/in/rafaeltozato81)
-- **GitHub:** [Rafael-TOZATO](https://github.com/Rafael-TOZATO)
-- **Medium:** [@ornelas.tozato](https://medium.com/@ornelas.tozato)
-- **Dev Hub:** [tozato-ai-core.vercel.app](https://tozato-ai-core.vercel.app)
-- **H-Folio:** [h-folio-l0.vercel.app](https://h-folio-l0.vercel.app)
-- **Microsoft Learn:** [rafaelornelastozato-2209](https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209)
+🐙 **CÓDIGOS E REPOSITÓRIOS**
+* GitHub: [github.com/Rafael-TOZATO](https://github.com/Rafael-TOZATO)
+
+✍️ **ARTIGOS E PUBLICAÇÕES**
+* Medium: [medium.com/@ornelas.tozato](https://medium.com/@ornelas.tozato)
+* Comunidade DEV: [dev.to/rafaeltozato](https://dev.to/rafaeltozato)
+
+💼 **CONTATO**
+* LinkedIn: [linkedin.com/in/rafaeltozato81](https://www.linkedin.com/in/rafaeltozato81)
+* E-mail: ornelas.tozato@gmail.com
