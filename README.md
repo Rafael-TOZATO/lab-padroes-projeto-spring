@@ -1,6 +1,8 @@
 <div align="center">
 
-![Explorando Padrões de Projetos na Prática com Java](./banner_explorando_projetos_java.jpg)
+<img src="./1795843283014.gif" alt="Explorando Padrões de Projetos na Prática com Java e Spring Boot" title="Explorando Padrões de Projetos na Prática com Java e Spring Boot" width="100%">
+
+</div>
 
 # ☕ Explorando Padrões de Projeto na Prática com Java & Spring Boot
 
