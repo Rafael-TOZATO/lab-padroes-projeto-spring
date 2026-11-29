@@ -6,14 +6,13 @@
 
 # ☕ Explorando Padrões de Projeto na Prática com Java & Spring Boot
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Build](https://img.shields.io/badge/Build-Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
-
-[![Security Scan](https://img.shields.io/badge/CodeQL-Passed-brightgreen?style=flat-square&logo=githubactions)](https://github.com/Rafael-TOZATO/lab-padroes-projeto-spring)
-[![Code Quality](https://img.shields.io/badge/Code_Quality-A%2B-blueviolet?style=flat-square&logo=sonarcloud)](https://github.com/Rafael-TOZATO/lab-padroes-projeto-spring)
-[![Maintained](https://img.shields.io/badge/Maintained%3F-yes-green.svg?style=flat-square)](https://github.com/Rafael-TOZATO)
+<p align="center">
+  <img src="[https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)" alt="Java 17+">
+  <img src="[https://img.shields.io/badge/Spring%20Boot-3.x-6DB33F?style=for-the-badge&logo=spring&logoColor=white](https://img.shields.io/badge/Spring%20Boot-3.x-6DB33F?style=for-the-badge&logo=spring&logoColor=white)" alt="Spring Boot 3.x">
+  <img src="[https://img.shields.io/badge/Apache%20Maven-Build-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white](https://img.shields.io/badge/Apache%20Maven-Build-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)" alt="Apache Maven">
+  <img src="[https://img.shields.io/badge/H2-Database-2563EB?style=for-the-badge](https://img.shields.io/badge/H2-Database-2563EB?style=for-the-badge)" alt="H2 Database">
+  <img src="[https://img.shields.io/badge/License-MIT-0F172A?style=for-the-badge](https://img.shields.io/badge/License-MIT-0F172A?style=for-the-badge)" alt="Licença MIT">
+</p>
 
 </div>
 
